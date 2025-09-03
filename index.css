@@ -1,0 +1,38 @@
+body {
+  margin: 0;
+  background: #1B244A;
+}
+
+.container {
+  display: flex;
+  justify-content: space-around;
+}
+h3 {
+  font-family: Verdana;
+  font-size: 40px;
+  font-weight: Bold;
+  color:white;
+}
+.display {
+  background: #080001;
+  color: #F94F6D;
+  width: 155px;
+  height: 120px;
+  border-radius: 5px;
+  text-align: end;
+  align-content: center;
+  font-size: larger;
+  font-size: 70px;
+}
+
+.btn {
+  background: #1B244A;
+  border: 1px solid #9AABD8;
+  width: 45px;
+  height: 45px;
+  border-radius: 5px;
+  color: #9AABD8;
+}
+.myFont {
+  font-family: "Cursed Timer Ulil";
+}
